@@ -1,6 +1,6 @@
 # 🦅 ANKA DURUM — Tek Kontrol Paneli
 
-_Güncelleme: 2026-12-18 14:51:52 TR · run 50289489474_
+_Güncelleme: 2026-12-18 20:14:29 TR · run 50346969701_
 
 ## ⚡ ANLIK (VPS'ten canlı)
 ```
@@ -10,7 +10,7 @@ SSH HATA — VPS/parola kontrol
 
 ## 🌅 Sabah İzleme (09:10 TR, EMIRSIZ)
 
-_2026-12-17 15:52:27 TR · run 50057213146_
+_2026-12-18 15:31:45 TR · run 50295816789_
 
 ```
 ssh: connect to host 78.135.87.29 port 22: Connection refused
