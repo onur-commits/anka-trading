@@ -1,6 +1,6 @@
 # 🦅 ANKA DURUM — Tek Kontrol Paneli
 
-_Güncelleme: 2026-12-22 00:57:14 TR · run 50908748180_
+_Güncelleme: 2026-12-22 16:19:06 TR · run 51067503344_
 
 ## ⚡ ANLIK (VPS'ten canlı)
 ```
